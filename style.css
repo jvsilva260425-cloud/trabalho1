@@ -1,71 +1,122 @@
-/* Reset básico */
+/* Reset moderno */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
-    background: #f1f1f1;
+    background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
+    transition: background 0.5s ease;
+}
+
+body:hover {
+    background: linear-gradient(135deg, #e0ebf5, #cdd9e6);
 }
 
 .container {
-    background: #fff;
-    padding: 30px 20px;
-    border-radius: 10px;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 15px;
     text-align: center;
-    max-width: 400px;
+    max-width: 450px;
     width: 90%;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.logo {
-    width: 150px;
-    margin-bottom: 20px;
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
 }
 
 h2 {
-    color: #2a2a2a;
-    margin-bottom: 10px;
+    color: #1f2937;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+h2:hover {
+    color: #0d4a7c;
 }
 
 p {
-    color: #555;
-    margin-bottom: 20px;
+    color: #4b5563;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    transition: color 0.3s ease;
+}
+
+p:hover {
+    color: #374151;
 }
 
 #whatsappButton {
     display: inline-block;
-    background-color: #25D366;
+    background: #25D366;
     color: #fff;
     text-decoration: none;
-    padding: 15px 25px;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: 600;
     border-radius: 50px;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease, transform 0.2s ease;
 }
 
 #whatsappButton:hover {
-    background-color: #1ebe5d;
+    background: #1ebe5d;
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.5);
+    transform: translateY(-3px) scale(1.05);
 }
 
-/* Responsivo */
-@media (max-width: 480px) {
+#whatsappButton:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
     .container {
-        padding: 20px 15px;
+        padding: 35px 25px;
     }
 
-    .logo {
-        width: 120px;
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    p {
+        font-size: 0.95rem;
     }
 
     #whatsappButton {
-        padding: 12px 20px;
-        font-size: 16px;
+        padding: 14px 28px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    #whatsappButton {
+        padding: 12px 25px;
+        font-size: 0.9rem;
     }
 }

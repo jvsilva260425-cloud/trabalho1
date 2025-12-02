@@ -9,10 +9,10 @@
 <body>
 
 <div class="container">
-    <img src="logo-casas-bahia.png" class="logo" alt="Logo Casas Bahia">
-
     <h2>Mande sua Ideia pelo WhatsApp</h2>
-    <p>Clique no botão abaixo e envie sua sugestão diretamente para nós pelo WhatsApp.</p>
+    
+    <p>Queremos ouvir você! Sua sugestão é muito importante para melhorarmos nosso ambiente e oferecer uma experiência cada vez mais agradável.  
+    Envie sua ideia pelo WhatsApp e nos ajude a crescer juntos.</p>
 
     <a id="whatsappButton" href="#" target="_blank">Enviar Ideia</a>
 </div>
@@ -20,7 +20,7 @@
 <script>
     // Número do WhatsApp no formato internacional (ex: 55 para Brasil, DDD + número)
     const numeroWhatsApp = "5531972171008"; 
-    const mensagemPadrao = "Olá, gostaria de enviar minha ideia:";
+    const mensagemPadrao = "Olá, gostaria de enviar minha ideia para ajudar a melhorar o ambiente:";
 
     const botao = document.getElementById("whatsappButton");
     botao.href = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensagemPadrao)}`;
